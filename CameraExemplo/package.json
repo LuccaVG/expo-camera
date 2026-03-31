@@ -9,11 +9,11 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "expo": "~50.0.11",
+    "expo": "~54.0.31",
     "expo-camera": "~14.0.6",
     "expo-status-bar": "~1.11.1",
     "react": "18.2.0",
-    "react-native": "0.73.4",
+    "react-native": "0.73.11",
     "expo-media-library": "~15.9.1"
   },
   "devDependencies": {
